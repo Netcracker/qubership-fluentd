@@ -1,6 +1,6 @@
 # hadolint global ignore=DL3002,DL3008
 ARG BUILDPLATFORM
-FROM --platform=$BUILDPLATFORM fluent/fluentd:v1.20.1-debian@sha256:dc29a865e58e563160c3b5ae209f0372470991f24226ed78e3896103090262fe
+FROM --platform=$BUILDPLATFORM fluent/fluentd:v1.20.1-debian@sha256:9e9f0b18cede2b447bb6c485a37828a03d29ed6d13c8bc00cfd89a9a9705f436
 
 ENV GEM_HOME="/fluentd/vendor/bundle/ruby/3.4.0" \
     BUNDLE_VERSION="4.0.18"
