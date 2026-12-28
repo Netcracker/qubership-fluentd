@@ -353,7 +353,7 @@ GEM
       faraday (~> 2.0)
       faraday-follow_redirects
     webrick (1.9.2)
-    yajl-ruby (1.4.4)
+    yajl-ruby (1.4.5)
     zstd-ruby (1.5.7.1)
 
 PLATFORMS
